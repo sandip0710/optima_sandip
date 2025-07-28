@@ -1,0 +1,26 @@
+
+/* Hide timeline headers in gantt-task-react */
+.gantt-container .calendar {
+  display: none !important;
+}
+
+.custom-icon {
+  background-color: #1C61AD; 
+  color: white;
+  border-radius: 50%;
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.custom-error {
+  background-color: red;
+  color: white;
+  border-radius: 50%;
+  width: 24px;
+  height: 23px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

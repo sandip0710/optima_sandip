@@ -1,0 +1,28 @@
+/* .card {
+  height: 50px;
+  width: 100%;
+  color: rgb(255, 0, 0);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+:global(.ant-menu-item-selected) {
+  background-color: rgba(255, 0, 0, 0.1) !important;
+}
+
+:global(.ant-menu-item-selected), 
+:global(.ant-menu-item-selected a), 
+:global(.ant-menu-item-selected span) {
+  color: rgb(255, 0, 0) !important;
+}
+
+:global(.ant-menu-item:hover) {
+  color: rgb(255, 0, 0) !important;
+}
+
+:global(.ant-menu-item-active) {
+  color: rgb(255, 0, 0) !important;
+} */

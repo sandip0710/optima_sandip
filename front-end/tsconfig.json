@@ -1,0 +1,21 @@
+{
+  "files": [],
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "pages/*": ["src/pages/*"],
+      "store/*": ["src/store/*"],
+      "components/*": ["src/components/*"],
+      "@interfaces/*": ["src/interfaces/*"]
+    }
+    
+  },
+  "references": [
+    {
+      "path": "./tsconfig.app.json"
+    },
+    {
+      "path": "./tsconfig.node.json"
+    }
+  ],
+}
