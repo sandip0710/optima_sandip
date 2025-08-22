@@ -2,8 +2,11 @@ import { MASTER_DATA_API_ENDPOINTS } from "Config/api.config"
 import { api } from "Service/api.service"
 
 
-export const getBomMasterTableData = async () => {
-    return await api.get(MASTER_DATA_API_ENDPOINTS.GET_BOM_MASTER_DATA)
+export const getBomMasterTableData = async (materialkey?: string) => {
+    const url = materialkey
+        ? `${MASTER_DATA_API_ENDPOINTS.GET_BOM_MASTER_DATA}?materialkey=${encodeURIComponent(materialkey)}`
+        : MASTER_DATA_API_ENDPOINTS.GET_BOM_MASTER_DATA
+    return await api.get(url)
 }
 
 export const getRmSafetyStockTableData = async () => {

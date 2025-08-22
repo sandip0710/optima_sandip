@@ -10,8 +10,8 @@ import { rmSafetyStockDataFromSAP } from "src/util/extended/sap/masterData/sap.r
 export class MasterDataService {
     constructor() { }
 
-    async getBomMasterData() {
-        const bomData = await bomMasterDataFromSAP()
+    async getBomMasterData(materialkey?: string) {
+        const bomData = await bomMasterDataFromSAP(materialkey)
         return bomData
     }
 

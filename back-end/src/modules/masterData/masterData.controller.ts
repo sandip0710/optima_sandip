@@ -1,4 +1,4 @@
-import { Controller, Get } from "@nestjs/common";
+import { Controller, Get, Query } from "@nestjs/common";
 import { MasterDataService } from "./masterData.service";
 import { Public } from "metadata.decorator";
 
@@ -10,9 +10,9 @@ export class MasterDataController {
 
     
     @Get('/bom-master-data')
-    async getBomMasterData() {
+    async getBomMasterData(@Query('materialkey') materialkey?: string) {
     console.log('I am getting the requste')
-        return await this.masterDataService.getBomMasterData()
+        return await this.masterDataService.getBomMasterData(materialkey)
         
     }
 

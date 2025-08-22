@@ -13,6 +13,16 @@ export const getManualSalesOrdersTableData = async () => {
 export const getOpenPurchaseOrdersTableData = async () => {
     return await api.get(DEMAND_PLANNING_API_ENDPOINTS.GET_OPEN_PURCHASE_ORDERS)
 }
+
+
+export const getGitDetails = async () => {
+    return await api.get(DEMAND_PLANNING_API_ENDPOINTS.GET_GIT_DETAILS)
+}
+
+export const getRawMaterialRequirements= async () => {
+    return await api.get(DEMAND_PLANNING_API_ENDPOINTS.GET_RAW_MATERIAL_REQUIREMENTS)
+}
+
 export const getSalesAndOperationPlanningTableData = async () => {
     return await api.get(DEMAND_PLANNING_API_ENDPOINTS.GET_SALES_AND_OPERATION_PLANNING_REPORTS)
 }

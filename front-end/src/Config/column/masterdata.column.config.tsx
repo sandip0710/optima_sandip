@@ -4,7 +4,7 @@ export const bomMasterColumns = [
     { key: 'materialcode', label: 'Material Code', sortable: true },
     { key: 'materialdescription', label: 'Material Description', sortable: true },
     { key: 'bom_description', label: 'BOM Description', sortable: true },
-    { key: 'version', label: 'Version', sortable: true },
+    { key: 'material_key', label: 'Material Key', sortable: true },
     { key: 'component_material', label: 'Component Material', sortable: true },
     { key: 'category', label: 'Category', sortable: true },
     { key: 'component_material_text', label: 'Component Material Text', sortable: true },

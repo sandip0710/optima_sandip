@@ -12,6 +12,18 @@ export const UserPrivateRoutes: RouteConfig[] = [
     exact: true,
   },
   {
+    path: "/RawMaterialRequirement",
+    component: lazy(() => import("../../pages/demandPlanning/rawMaterialRequirement/rawMaterialRequirement")),
+    layout: MainLayout,
+    exact: true
+  },
+  {
+    path: "/GitDetails",
+    component: lazy(() => import("../../pages/demandPlanning/gitDetails/gitDetails")),
+    layout: MainLayout,
+    exact: true
+  },
+  {
     path: "/LineCapacity",
     component: lazy(() => import("../../pages/masterData/lineCapacity/lineCapacity")),
     layout: MainLayout,

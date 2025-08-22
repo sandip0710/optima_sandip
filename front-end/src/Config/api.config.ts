@@ -29,7 +29,10 @@ export const DEMAND_PLANNING_API_ENDPOINTS = {
     GET_SALES_AND_OPERATION_PLANNING_REPORTS: `${DEMAND_PLANNING_BASE_URL}/sales-and-operation-planning-reports`,
     CREATE_SALES_ORDER: `${DEMAND_PLANNING_BASE_URL}/create-sales-order`,
     GET_TOC_FALTA_DATA: `${DEMAND_PLANNING_BASE_URL}/toc-falta-data`,
-    GET_TOC_CHENNAI_DATA: `${DEMAND_PLANNING_BASE_URL}/toc-chennai-data`
+    GET_TOC_CHENNAI_DATA: `${DEMAND_PLANNING_BASE_URL}/toc-chennai-data`,
+    GET_GIT_DETAILS: `${DEMAND_PLANNING_BASE_URL}/git-details`,
+    GET_RAW_MATERIAL_REQUIREMENTS: `${DEMAND_PLANNING_BASE_URL}/raw-material-requirements`
+
 }
 
 export const ACTION_ITEM_API_ENDPOINTS = {

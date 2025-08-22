@@ -6,7 +6,7 @@ import { create } from "zustand";
 interface IBomMasterStore {
     bomMasterData: any,
     actions: {
-        getBomMasterData: () => Promise<any>
+        getBomMasterData: (materialkey?: string) => Promise<any>
     };
 };
 
@@ -18,9 +18,9 @@ const useBomMasterStore = create<IBomMasterStore>((set) => ({
 
     actions: {
 
-        getBomMasterData: async () => {
+        getBomMasterData: async (materialkey?: string) => {
             return await handleRequest(set, async () => {
-                const response = await getBomMasterTableData()
+                const response = await getBomMasterTableData(materialkey)
                 set({ bomMasterData: response })
                 
             }, '')
